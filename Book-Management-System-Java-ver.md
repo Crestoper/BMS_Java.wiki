@@ -1,4 +1,3 @@
-Book Management System Java ver
 사용 기술 : Java
 1. 기본 Java만을 이용한 Book Management System.
 2. Eclipse의 Console화면에 구현.
